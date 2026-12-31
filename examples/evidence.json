@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "scope": "synthetic-local",
+  "cases": [
+    {
+      "case_id": "CASE-001",
+      "component": "customer-search",
+      "baseline": {
+        "user_controls_values": true,
+        "parameterized_values": false,
+        "dynamic_identifiers": true,
+        "identifiers_allowlisted": false,
+        "least_privilege": false,
+        "generic_errors": true,
+        "query_reviewed": true
+      },
+      "retest": {
+        "user_controls_values": true,
+        "parameterized_values": true,
+        "dynamic_identifiers": true,
+        "identifiers_allowlisted": true,
+        "least_privilege": true,
+        "generic_errors": true,
+        "query_reviewed": true
+      }
+    },
+    {
+      "case_id": "CASE-002",
+      "component": "report-export",
+      "baseline": {
+        "user_controls_values": true,
+        "parameterized_values": false,
+        "dynamic_identifiers": true,
+        "identifiers_allowlisted": false,
+        "least_privilege": false,
+        "generic_errors": true,
+        "query_reviewed": true
+      },
+      "retest": {
+        "user_controls_values": true,
+        "parameterized_values": true,
+        "dynamic_identifiers": true,
+        "identifiers_allowlisted": true,
+        "least_privilege": false,
+        "generic_errors": true,
+        "query_reviewed": true
+      }
+    },
+    {
+      "case_id": "CASE-003",
+      "component": "order-history",
+      "baseline": {
+        "user_controls_values": true,
+        "parameterized_values": true,
+        "dynamic_identifiers": true,
+        "identifiers_allowlisted": true,
+        "least_privilege": true,
+        "generic_errors": true,
+        "query_reviewed": true
+      },
+      "retest": {
+        "user_controls_values": true,
+        "parameterized_values": true,
+        "dynamic_identifiers": true,
+        "identifiers_allowlisted": true,
+        "least_privilege": true,
+        "generic_errors": false,
+        "query_reviewed": true
+      }
+    },
+    {
+      "case_id": "CASE-004",
+      "component": "customer-search",
+      "baseline": {
+        "user_controls_values": true,
+        "parameterized_values": false,
+        "dynamic_identifiers": true,
+        "identifiers_allowlisted": false,
+        "least_privilege": false,
+        "generic_errors": true,
+        "query_reviewed": true
+      },
+      "retest": null
+    }
+  ]
+}
